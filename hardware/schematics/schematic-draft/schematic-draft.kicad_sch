@@ -1333,6 +1333,150 @@
 				)
 			)
 		)
+		(symbol "Diode:PTVS20VZ1USK"
+			(pin_numbers hide)
+			(pin_names hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PTVS20VZ1USK"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_SMD:Nexperia_DSN1608-2_1.6x0.8mm"
+				(at 0 -4.445 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS20VZ1USK.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "20V, 2000W TVS unidirectional diode, DSN1608-2"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "TVS diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "*DSN1608?2*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "PTVS20VZ1USK_0_1"
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "PTVS20VZ1USK_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
 		(symbol "Regulator_Linear:L7805"
 			(pin_names
 				(offset 0.254)
@@ -1906,12 +2050,138 @@
 				)
 			)
 		)
+		(symbol "power:VDD"
+			(power)
+			(pin_numbers hide)
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "VDD"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VDD\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "VDD_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VDD_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
 	)
 	(junction
 		(at 71.12 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "06ea8997-5bb0-4339-8a60-ac3ae694e2dc")
+	)
+	(junction
+		(at 219.71 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "12759f1a-22e1-44c1-9abb-e21d677addc2")
 	)
 	(junction
 		(at 90.17 52.07)
@@ -1984,6 +2254,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9bc22ed4-04f1-4189-9677-dc57cb8a6573")
+	)
+	(junction
+		(at 87.63 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a566dc87-50f7-4e6b-8a49-dd4d4e1da1b3")
 	)
 	(junction
 		(at 176.53 57.15)
@@ -2116,6 +2392,16 @@
 			(type default)
 		)
 		(uuid "299d61da-b147-4347-8ab2-2787c710ae9d")
+	)
+	(wire
+		(pts
+			(xy 87.63 52.07) (xy 90.17 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a5fbb41-3295-4b2d-adf1-b7969f9cf895")
 	)
 	(wire
 		(pts
@@ -2259,6 +2545,26 @@
 	)
 	(wire
 		(pts
+			(xy 219.71 49.53) (xy 212.09 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d3da174-dcd6-461d-b4e1-3c763e400e42")
+	)
+	(wire
+		(pts
+			(xy 83.82 52.07) (xy 87.63 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ff43040-17a7-452e-93e3-803801e417d1")
+	)
+	(wire
+		(pts
 			(xy 59.69 52.07) (xy 62.23 52.07)
 		)
 		(stroke
@@ -2266,16 +2572,6 @@
 			(type default)
 		)
 		(uuid "76fd9596-4ab5-4393-ba84-35faacc32a72")
-	)
-	(wire
-		(pts
-			(xy 83.82 52.07) (xy 90.17 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "81d07e1e-5569-4c68-b748-fcc27ed01054")
 	)
 	(wire
 		(pts
@@ -2346,6 +2642,16 @@
 			(type default)
 		)
 		(uuid "983a112d-8022-41ae-8940-4a1843beb4e7")
+	)
+	(wire
+		(pts
+			(xy 73.66 64.77) (xy 73.66 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98b27d56-5526-45e0-8159-9e7ba17f9d11")
 	)
 	(wire
 		(pts
@@ -2536,16 +2842,6 @@
 			(type default)
 		)
 		(uuid "db784a4b-7b04-4d66-9b0c-946f83b44021")
-	)
-	(wire
-		(pts
-			(xy 73.66 64.77) (xy 73.66 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ddc9291b-89d7-434f-9c71-8c74356aefab")
 	)
 	(wire
 		(pts
@@ -2881,7 +3177,7 @@
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0c1ffaeb-231d-4e9d-a68b-d089e3757b57")
@@ -2963,8 +3259,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
-			(at 195.58 60.9599 0)
+		(property "Value" "22uF"
+			(at 194.564 61.468 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2972,7 +3268,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm"
 			(at 192.7352 63.5 0)
 			(effects
 				(font
@@ -3009,6 +3305,74 @@
 			(project ""
 				(path "/b73397e0-0860-41ff-9a8f-750f07441a4c"
 					(reference "C2_1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 215.9 49.53 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0d919f65-b1d1-4727-92b5-75b7dda4129b")
+		(property "Reference" "F3"
+			(at 215.9 43.18 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Fuse"
+			(at 215.9 45.72 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "fuse_O:FUS_RUEF600_TYCO_TYC"
+			(at 215.9 51.308 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 215.9 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 215.9 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "639e4fab-97db-4862-a0e2-e2b648e1ad6c")
+		)
+		(pin "2"
+			(uuid "e20b3530-f875-45f2-95c9-8995f3e5d9ce")
+		)
+		(instances
+			(project ""
+				(path "/b73397e0-0860-41ff-9a8f-750f07441a4c"
+					(reference "F3")
 					(unit 1)
 				)
 			)
@@ -3104,7 +3468,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "connectors_sdp:XT90_pigtail_wire"
 			(at 54.61 52.07 0)
 			(effects
 				(font
@@ -3165,7 +3529,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "22uF"
 			(at 215.9 60.9599 0)
 			(effects
 				(font
@@ -3174,7 +3538,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm"
 			(at 213.0552 63.5 0)
 			(effects
 				(font
@@ -3242,7 +3606,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm"
 			(at 132.08 33.3248 0)
 			(effects
 				(font
@@ -3377,7 +3741,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm"
 			(at 91.1352 68.58 0)
 			(effects
 				(font
@@ -3437,8 +3801,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
-			(at 205.74 60.9599 0)
+		(property "Value" "22uF"
+			(at 205.486 61.722 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3446,7 +3810,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm"
 			(at 202.8952 63.5 0)
 			(effects
 				(font
@@ -3516,7 +3880,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 177.546 53.594 90)
 			(effects
 				(font
@@ -3651,7 +4015,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 217.17 137.16 0)
 			(effects
 				(font
@@ -3765,7 +4129,7 @@
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3fc76af0-c072-4e3b-8f0b-b985b538d6e6")
@@ -3826,17 +4190,17 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 212.09 49.53 0)
+		(lib_id "power:VDD")
+		(at 87.63 52.07 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "509b48b6-976e-400b-9b81-a24c6753681f")
-		(property "Reference" "#PWR024"
-			(at 212.09 53.34 0)
+		(uuid "4cf8b35f-1540-4edd-82b6-3ec92f4813e3")
+		(property "Reference" "#PWR025"
+			(at 87.63 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3844,8 +4208,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+5V"
-			(at 212.09 44.45 0)
+		(property "Value" "+14.8V"
+			(at 87.63 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3853,7 +4217,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 212.09 49.53 0)
+			(at 87.63 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3862,7 +4226,73 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 212.09 49.53 0)
+			(at 87.63 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
+			(at 87.63 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2371aebe-8717-431f-8320-7550a11386c9")
+		)
+		(instances
+			(project ""
+				(path "/b73397e0-0860-41ff-9a8f-750f07441a4c"
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 219.71 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "509b48b6-976e-400b-9b81-a24c6753681f")
+		(property "Reference" "#PWR024"
+			(at 219.71 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 219.71 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 219.71 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 219.71 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3871,7 +4301,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 212.09 49.53 0)
+			(at 219.71 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3919,7 +4349,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm"
 			(at 148.2852 78.74 0)
 			(effects
 				(font
@@ -3987,7 +4417,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "7447471033:WE-TIS_111190"
 			(at 152.4 49.53 0)
 			(effects
 				(font
@@ -4101,7 +4531,7 @@
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "54c9ca12-11e7-4979-a383-803a4170c246")
@@ -4171,7 +4601,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6164d73c-b4d5-434c-ab2e-5465ddc045e1")
-		(property "Reference" "C55"
+		(property "Reference" "Css1"
 			(at 105.41 63.4999 0)
 			(effects
 				(font
@@ -4189,7 +4619,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm"
 			(at 102.5652 68.58 0)
 			(effects
 				(font
@@ -4225,7 +4655,7 @@
 		(instances
 			(project ""
 				(path "/b73397e0-0860-41ff-9a8f-750f07441a4c"
-					(reference "C55")
+					(reference "Css1")
 					(unit 1)
 				)
 			)
@@ -4303,7 +4733,7 @@
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6f090749-6501-45f1-a9ff-591de7984ac5")
@@ -4378,7 +4808,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "76e43c76-6dcb-44df-8eb0-25f906a36daf")
 		(property "Reference" "#PWR07"
 			(at 212.09 156.21 0)
@@ -4389,12 +4818,13 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+BATT"
-			(at 212.09 147.32 0)
+		(property "Value" "+14.8V"
+			(at 209.042 148.082 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -4462,7 +4892,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-15_P12.70mm_Horizontal"
 			(at 80.01 52.07 0)
 			(effects
 				(font
@@ -4510,7 +4940,7 @@
 		(unit 1)
 		(exclude_from_sim yes)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7e21acf9-ee17-4f10-9de7-ee1c3b514003")
@@ -4602,7 +5032,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 148.336 67.564 90)
 			(effects
 				(font
@@ -4672,7 +5102,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm"
 			(at 162.2552 74.93 0)
 			(effects
 				(font
@@ -4709,6 +5139,76 @@
 			(project ""
 				(path "/b73397e0-0860-41ff-9a8f-750f07441a4c"
 					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:PTVS20VZ1USK")
+		(at 73.66 60.96 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "91101d24-9fce-4795-b0e8-649b30d38de3")
+		(property "Reference" "D3"
+			(at 76.2 59.6899 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TVS"
+			(at 76.2 62.2299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-15_P12.70mm_Horizontal"
+			(at 69.215 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS20VZ1USK.pdf"
+			(at 73.66 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "20V, 2000W TVS unidirectional diode, DSN1608-2"
+			(at 73.66 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "8eeee894-cc5d-4ca0-85a9-f9d9e6d69b4c")
+		)
+		(pin "1"
+			(uuid "1d4a2182-09a6-4b14-b5b8-0807f6dd6282")
+		)
+		(instances
+			(project ""
+				(path "/b73397e0-0860-41ff-9a8f-750f07441a4c"
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -5070,7 +5570,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fuse2:3582"
 			(at 67.31 53.848 90)
 			(effects
 				(font
@@ -5269,7 +5769,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOIC127P600X163-9N"
+		(property "Footprint" "AP64501:SOIC127P600X163-9N"
 			(at 138.43 144.45 0)
 			(effects
 				(font
@@ -5411,7 +5911,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "connectors_sdp:XT90_pigtail_wire"
 			(at 217.17 152.4 0)
 			(effects
 				(font
@@ -5448,76 +5948,6 @@
 			(project ""
 				(path "/b73397e0-0860-41ff-9a8f-750f07441a4c"
 					(reference "J5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_TVS")
-		(at 73.66 60.96 90)
-		(unit 1)
-		(exclude_from_sim yes)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b6a9fefe-5d95-42a5-8176-387f6179b402")
-		(property "Reference" "D3"
-			(at 76.2 59.6899 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D_TVS"
-			(at 76.2 62.2299 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 73.66 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 73.66 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 73.66 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "0f6c4019-673e-4085-9b3f-6f07d4b4005a")
-		)
-		(pin "2"
-			(uuid "7a46db2c-c661-4e7a-88f1-8d042b598b50")
-		)
-		(instances
-			(project "schematic-draft"
-				(path "/b73397e0-0860-41ff-9a8f-750f07441a4c"
-					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -5615,7 +6045,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 217.17 106.68 0)
 			(effects
 				(font
@@ -5663,7 +6093,7 @@
 		(unit 1)
 		(exclude_from_sim yes)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c677bae3-d2d7-435a-9c27-0e4108a33e91")
@@ -5819,7 +6249,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 177.546 61.214 90)
 			(effects
 				(font
@@ -5888,7 +6318,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 217.17 121.92 0)
 			(effects
 				(font
@@ -6002,7 +6432,7 @@
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(dnp no)
 		(uuid "ddb9f7f7-1e7d-44af-91fc-c60f1e68564e")
 		(property "Reference" "#FLG02"
@@ -6199,7 +6629,7 @@
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(dnp no)
 		(uuid "e7b43b86-14f3-4e6c-8f1a-b9922c6a8184")
 		(property "Reference" "J1"
@@ -6332,7 +6762,7 @@
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed60061a-6658-4375-aaf3-2e1a59fd9eb2")
@@ -6464,7 +6894,7 @@
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f571c5a5-299a-401e-97ef-5c6fef93c796")
@@ -6530,7 +6960,7 @@
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f8cd8f37-0c29-4a92-aacc-b0aabefbfec7")
@@ -6600,7 +7030,7 @@
 		(unit 1)
 		(exclude_from_sim yes)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fdbc20a5-0535-40c7-9af3-abf7c9492f03")

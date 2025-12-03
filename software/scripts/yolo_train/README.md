@@ -1,5 +1,10 @@
-This folder is for the jupyter notebook used to train the yolo model.
+This folder is for the jupyter notebooks and scripts used to train the yolo model and convert it to .hef
 
-The yolo.yml file is a conda environment configuration file. Once miniconda is installed, install the required packages using:
+conda-envs contains .yml files to install two conda environments. One for training the yolo model, and one for converting to hailo .hef
 
-'conda env create -f yolo.yml -n yolo'
+To install each environment, do:
+
+conda create -f yolo.yaml -n yolo
+conda create -f hailo.yml -n hailo
+
+Convert onnx contains scripts and config files to conver .onnx model to .hef. Everything in that dir must be ran with the hailo conda environment

@@ -7,4 +7,6 @@ To install each environment, do:
 conda create -f yolo.yaml -n yolo
 conda create -f hailo.yml -n hailo
 
-Convert onnx contains scripts and config files to conver .onnx model to .hef. Everything in that dir must be ran with the hailo conda environment
+Convert onnx contains scripts and config files to conver .onnx model to .hef
+
+All scripts were written to be ran in the same directory as image data

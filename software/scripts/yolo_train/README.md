@@ -4,8 +4,8 @@ conda-envs contains .yml files to install two conda environments. One for traini
 
 To install each environment, do:
 
-conda create -f yolo.yaml -n yolo
-conda create -f hailo.yml -n hailo
+"conda create -f yolo.yaml -n yolo"
+"conda create -f hailo.yml -n hailo"
 
 Convert onnx contains scripts and config files to conver .onnx model to .hef
 

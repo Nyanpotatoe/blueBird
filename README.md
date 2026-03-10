@@ -1,4 +1,4 @@
-# SDP26 – Team 39
+# SDP26 – Team 39 - Bluebird Ski Slope SAR Drone
 
 This repository contains all project artifacts for our year-long capstone project.  
 It is organized to clearly separate **hardware** and **software** development, while also supporting shared documentation, data, and results.
